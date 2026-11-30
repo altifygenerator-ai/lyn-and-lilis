@@ -18,6 +18,8 @@ import SeoJsonLd from "@/components/SeoJsonLd";
 import { localBusinessSchema } from "@/lib/seo";
 
 export const metadata: Metadata = {
+  title: "House Cleaning in Hot Springs, AR & Nearby Areas",
+  description: "Local house cleaners serving Hot Springs, Glenwood, Amity, Arkadelphia and Malvern, AR. Weekly or biweekly cleaning, deep cleans and Airbnb turnovers. Call 870-260-4536 for a quote.",
   alternates: {
     canonical: "/",
   },
@@ -34,14 +36,14 @@ export default function Home() {
         <Hero />
         <TrustBar />
         <ServicesSection />
+        <ReviewsSection />
+        <ServiceAreas />
         <TobaccoWallCleaningFeature />
         <AddOnsSection />
         <SeniorPricingSection />
         <BeforeAfterSection />
         <GallerySection />
-        <ReviewsSection />
         <AboutPreview />
-        <ServiceAreas />
         <BookingPaymentSection />
         <QuoteForm />
       </main>
