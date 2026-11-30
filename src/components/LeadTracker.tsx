@@ -8,6 +8,8 @@ export function readAttribution(): Attribution {
   const params = new URLSearchParams(window.location.search);
   let first: Partial<Attribution> = {};
   try { first = JSON.parse(sessionStorage.getItem(STORE) || "{}") as Partial<Attribution>; } catch { /* ignore bad browser data */ }
+  const hasNewCampaign = ["utm_source","utm_medium","utm_campaign"].some(key => params.has(key));
+  if (hasNewCampaign) first = {};
   return {
     source_page:window.location.href.slice(0,600),
     referrer:(first.referrer || document.referrer || "").slice(0,600),
@@ -20,8 +22,8 @@ export function readAttribution(): Attribution {
 export default function LeadTracker({business}:{business:BusinessKey}) {
   useEffect(()=>{
     try {
-      if(!sessionStorage.getItem(STORE)) {
-        const params=new URLSearchParams(window.location.search);
+      const params=new URLSearchParams(window.location.search);
+      if(!sessionStorage.getItem(STORE) || ["utm_source","utm_medium","utm_campaign"].some(key=>params.has(key))) {
         sessionStorage.setItem(STORE,JSON.stringify({
           landing_page:window.location.href,
           referrer:document.referrer,
