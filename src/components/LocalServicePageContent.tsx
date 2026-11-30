@@ -19,6 +19,9 @@ export default function LocalServicePageContent({
   const images = getServiceImages(service.slug);
   const localDetails = getLocalServiceDetails(location.slug, service.slug);
   const isRecurringCleaning = service.slug === "standard-cleaning";
+  const isRental = service.slug === "airbnb-cleaning";
+  const quoteService = isRental ? "Airbnb / Rental Turnover" : isRecurringCleaning ? "Standard Cleaning" : service.slug === "deep-cleaning" ? "Deep Cleaning" : service.slug === "move-in-move-out-cleaning" ? "Move-In / Move-Out Cleaning" : "";
+  const quoteHref = quoteService ? `/?service=${encodeURIComponent(quoteService)}#quote` : "/#quote";
   const isSpecialtyHomeService = [
     "home-organization",
     "senior-home-help",
@@ -58,10 +61,11 @@ export default function LocalServicePageContent({
               </p>
 
               <div className="mt-8 flex flex-wrap gap-4">
-                <Link href="/#quote" className="btn-primary">
+                <Link href={quoteHref} className="btn-primary">
                   Request a Quote <FaArrowRight />
                 </Link>
 
+                <a href="tel:8702604536" className="btn-secondary">Call (870) 260-4536</a>
                 <Link href={location.href} className="btn-secondary">
                   View {location.city} Services
                 </Link>
@@ -155,6 +159,7 @@ export default function LocalServicePageContent({
         </div>
       </section>
 
+      {isRental && <section className="section-padding bg-white"><div className="container-custom px-5"><h2 className="font-heading text-3xl font-bold">Optional hot tub care for {location.city} rentals</h2><p className="mt-4 max-w-3xl leading-7 text-black/70">Ask about adding hot tub care to your turnover checklist. We discuss equipment, water-care needs, scheduling and responsibilities with the host in advance. Pricing depends on the property and agreed scope.</p><Link href={quoteHref} className="btn-primary mt-5">Request a rental cleaning quote</Link></div></section>}
       <ServicePricingSection serviceSlug={service.slug} />
 
       <section className="section-padding bg-white">
@@ -203,7 +208,7 @@ export default function LocalServicePageContent({
           </div>
 
           <div className="mt-10 flex flex-wrap gap-4">
-            <Link href="/#quote" className="btn-primary">
+            <Link href={quoteHref} className="btn-primary">
               Get a Cleaning Quote <FaArrowRight />
             </Link>
 
