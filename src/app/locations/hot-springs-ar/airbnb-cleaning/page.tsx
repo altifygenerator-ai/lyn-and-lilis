@@ -40,7 +40,7 @@ const faqs = [
 export const metadata: Metadata = {
   title: "Airbnb Cleaning in Hot Springs, AR | Vacation Rental Turnovers",
   description:
-    "Airbnb cleaning, vacation rental cleaning, and rental turnover cleaning in Hot Springs, Arkansas, Lake Hamilton, Lake Catherine, and nearby areas.",
+    "Local Airbnb turnover cleaning and optional hot tub care in Hot Springs, Lake Hamilton and nearby areas. Ask about guest-ready cleaning and scheduling.",
   alternates: {
     canonical: canonicalPath,
   },
@@ -184,6 +184,7 @@ export default function HotSpringsAirbnbCleaningPage() {
                 "Basic restock if provided",
                 "Linen reset if agreed on",
                 "Final guest-area check",
+                "Hot tub care by arrangement",
               ].map((item) => (
                 <div key={item} className="card">
                   <p className="font-semibold">{item}</p>
@@ -193,6 +194,15 @@ export default function HotSpringsAirbnbCleaningPage() {
           </div>
         </section>
 
+        <section className="section">
+          <div className="container">
+            <div className="soft-card p-6">
+              <h2 className="section-title">Hot tub care for vacation rental hosts</h2>
+              <p className="mt-4 leading-7">Have a hot tub at your Airbnb or lake house? Ask us about adding hot tub care to your turnover routine. We can discuss the property, equipment, water-care requirements and agreed checklist before the first clean. Hot tub service is quoted separately as needed.</p>
+              <a href="tel:8702604536" className="btn-primary mt-5">Call about rental cleaning</a>
+            </div>
+          </div>
+        </section>
         <section className="section section-soft">
           <div className="container">
             <div className="section-heading">
