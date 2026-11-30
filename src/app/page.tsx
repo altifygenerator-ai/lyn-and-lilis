@@ -38,6 +38,7 @@ export default function Home() {
         <ServicesSection />
         <ServiceAreas />
         <ReviewsSection />
+        <QuoteForm />
         <AddOnsSection />
         <SeniorPricingSection />
         <TobaccoWallCleaningFeature />
@@ -45,7 +46,6 @@ export default function Home() {
         <GallerySection />
         <AboutPreview />
         <BookingPaymentSection />
-        <QuoteForm />
       </main>
 
       <Footer />
