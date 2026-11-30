@@ -6,9 +6,9 @@ import { locations } from "@/data/locations";
 const location = locations.find((item) => item.slug === "glenwood-ar");
 
 export const metadata: Metadata = {
-  title: "House Cleaning in Glenwood, AR",
+  title: "House Cleaning in Glenwood, AR | Regular & Deep Cleans",
   description:
-    "Local house cleaning in Glenwood, AR for homes, cabins, rentals, and busy households. Recurring, deep, Airbnb turnover, move-out, and office cleaning.",
+    "Local Glenwood, Arkansas house cleaners for weekly or biweekly cleaning, deep cleans, cabins and Caddo River rental turnovers. Call 870-260-4536 for a quote.",
   alternates: {
     canonical: "/house-cleaning-glenwood-ar",
   },
