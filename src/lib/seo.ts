@@ -34,7 +34,7 @@ export function breadcrumbSchema(items: { name: string; url: string }[]) {
 export function localBusinessSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "CleaningService",
+    "@type": "LocalBusiness",
     "@id": businessId,
     name: "Lyn & Lili’s Tidy House Home Services",
     alternateName: "Lyn & Lili’s Tidy House",
@@ -77,7 +77,15 @@ export function localBusinessSchema() {
       { "@type": "Place", name: "Mountain Pine, Arkansas" },
       { "@type": "Place", name: "Pearcy, Arkansas" },
     ],
-    serviceType: [
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Cleaning and home services",
+      itemListElement: services.map((service) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", name: service.title, url: absoluteUrl(`/services/${service.slug}`) },
+      })),
+    },
+    knowsAbout: [
       "House Cleaning",
       "Recurring House Cleaning",
       "Weekly House Cleaning",
@@ -109,7 +117,7 @@ export function locationServiceSchema(location: Location) {
     description: location.intro,
     url: `${siteUrl}${location.href}`,
     provider: {
-      "@type": "CleaningService",
+      "@type": "LocalBusiness",
       "@id": businessId,
     },
     areaServed: {
@@ -154,7 +162,7 @@ export function serviceSchema(service: Service, location?: Location) {
       ? `${schemaName}. ${service.description}`
       : service.metaDescription,
     provider: {
-      "@type": "CleaningService",
+      "@type": "LocalBusiness",
       "@id": businessId,
     },
     areaServed: location
