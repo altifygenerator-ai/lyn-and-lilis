@@ -15,6 +15,8 @@ export function cleanAttribution(input: Partial<Attribution>): Attribution {
 }
 export function leadChannel(input: Attribution): Channel {
   const s = (input.referrer + " " + input.utm_source).toLowerCase();
+  if (/^(cpc|ppc|paid[-_ ]?search|paid[-_ ]?social|cpm|display|paid)$/i.test(input.utm_medium)) return "campaign";
+  if (/^referral$/i.test(input.utm_medium)) return "referral";
   if (/chatgpt|openai|perplexity|copilot|gemini|claude\.ai|you\.com|poe\.com|meta\.ai/.test(s)) return "ai_search";
   if (/google\.|bing\.|yahoo\.|duckduckgo\.|ecosia\.|brave\./.test(s)) return "organic_search";
   if (/facebook|instagram|tiktok|nextdoor|reddit|pinterest|linkedin|threads\./.test(s)) return "social";
@@ -28,7 +30,7 @@ export function leadChannel(input: Attribution): Channel {
 }
 async function insert(table: "local_service_leads" | "local_service_events", payload: Record<string, unknown>) {
   const response = await fetch(LEADS_SUPABASE_URL + "/rest/v1/" + table, {
-    method:"POST", cache:"no-store",
+    method:"POST", cache:"no-store", keepalive: table === "local_service_events",
     headers: {
       "apikey":LEADS_PUBLISHABLE_KEY,
       "Content-Type":"application/json",
