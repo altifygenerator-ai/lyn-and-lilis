@@ -5,12 +5,15 @@ import { motion } from "framer-motion";
 import { services } from "@/data/services";
 import { FaCheck, FaArrowRight } from "react-icons/fa6";
 
+const serviceOrder = ["standard-cleaning", "airbnb-cleaning", "deep-cleaning", "senior-home-help", "move-in-move-out-cleaning", "home-organization", "professional-building-cleaning", "holiday-special-occasion-cleaning", "tobacco-residue-wall-cleaning"];
+const orderedServices = [...services].sort((a,b) => serviceOrder.indexOf(a.slug) - serviceOrder.indexOf(b.slug));
+
 export default function ServicesSection() {
   return (
     <section id="services" className="section-padding">
       <div className="container-custom">
         <motion.div
-          initial={{ opacity: 0, y: 22 }}
+          initial={false}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.5 }}
@@ -32,13 +35,13 @@ export default function ServicesSection() {
         </motion.div>
 
         <div className="grid gap-5 px-5 md:grid-cols-2 lg:grid-cols-3">
-          {services.map((service, index) => {
+          {orderedServices.map((service, index) => {
             const Icon = service.icon;
 
             return (
               <div key={service.slug} className="contents">
                 <motion.div
-                  initial={{ opacity: 0, y: 24 }}
+                  initial={false}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "-60px" }}
                   transition={{ duration: 0.45, delay: index * 0.06 }}
@@ -61,6 +64,7 @@ export default function ServicesSection() {
 
                     <p className="mt-4 text-black/65">
                       {service.description}
+                      {service.slug === "airbnb-cleaning" ? " Ask about optional hot tub care." : ""}
                     </p>
 
                     <ul className="mt-5 space-y-2 text-sm text-black/65">
