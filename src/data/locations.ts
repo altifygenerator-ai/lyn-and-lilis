@@ -84,13 +84,13 @@ export const locations = [
     headline: "House Cleaning Services in Glenwood, Arkansas",
     pageFocus: "family homes, rental properties, and lake-area cleaning",
     intro:
-      "Lyn & Lili’s provides house cleaning, deep cleaning, tobacco residue wall cleaning, move-in and move-out cleaning, Airbnb turnover cleaning, and small business cleaning for homes and properties in Glenwood, Arkansas and surrounding areas.",
+      "Looking for a local house cleaner in Glenwood, Arkansas? Lyn & Lili’s offers weekly and biweekly house cleaning, one-time deep cleans, move-out cleaning and vacation rental turnovers. We bring our own supplies and quote by the job, so you know what to expect before we start.",
     localAngle:
       "Glenwood has a mix of everyday homes, rental properties, weekend visitors, and nearby lake-area places. We help homeowners and property owners keep things clean without making them chase down help or deal with confusing pricing.",
 
     uniqueSectionTitle: "Cleaning for Glenwood homes, rentals, and lake-area stays",
     uniqueSectionBody:
-      "Around Glenwood, cleaning needs often come from busy households, rentals, weekend properties, and homes that need a reset after a busy season. Whether it is a regular house cleaning, a deep clean, or a rental turnover, we keep the work straightforward and dependable.",
+      "For families in Glenwood, routine cleaning can take care of kitchens, bathrooms, floors and dusting on a weekly or biweekly schedule. For Caddo River cabins and weekend rentals, we can arrange guest-ready turnovers around checkout and check-in times, subject to availability. One-time deep cleans are available when you need a fresh start instead of a recurring appointment.",
 
     priorityServiceSlugs: [
       "standard-cleaning",
@@ -115,11 +115,11 @@ export const locations = [
       },
       {
         text: "Airbnb cleaning in Glenwood",
-        href: "/services/airbnb-cleaning",
+        href: "/locations/glenwood-ar/airbnb-cleaning",
       },
       {
         text: "deep cleaning in Glenwood AR",
-        href: "/services/deep-cleaning",
+        href: "/locations/glenwood-ar/deep-cleaning",
       },
       {
         text: "tobacco residue wall cleaning in Glenwood",
