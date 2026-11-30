@@ -18,7 +18,7 @@ export default function Header() {
           </div>
         </Link>
 
-        <nav className="hidden items-center gap-8 text-sm font-semibold text-black/70 md:flex">
+        <nav className="hidden items-center gap-4 text-sm font-semibold text-black/70 lg:flex">
           <Link href="/#services" className="hover:text-[var(--pink)]">
             Services
           </Link>
@@ -34,12 +34,13 @@ export default function Header() {
           <Link href="/faq" className="hover:text-[var(--pink)]">
             FAQ
           </Link>
+          <a href="tel:8702604536" className="inline-flex items-center gap-2 whitespace-nowrap font-bold text-[var(--gray-dark)]"><FaPhone /> (870) 260-4536</a>
           <Link href="/#quote" className="btn-primary">
             Get a Quote
           </Link>
         </nav>
 
-        <a href="tel:8702604536" className="btn-primary md:hidden">
+        <a href="tel:8702604536" className="btn-primary lg:hidden">
           <FaPhone /> Call
         </a>
       </div>
