@@ -592,7 +592,7 @@ export const services = [
       "Airbnb cleaning and vacation rental turnover cleaning for short-term rentals, cabins, lake homes, and guest-ready properties in Hot Springs, Glenwood, and nearby Arkansas areas.",
 
     heroText:
-      "Reliable turnover cleaning for hosts and property owners who need rentals cleaned, reset, and ready before the next guest arrives.",
+      "Reliable turnover cleaning for hosts and property owners who need rentals cleaned, reset, and ready before the next guest arrives. Ask about adding hot tub care to your agreed turnover checklist.",
 
     pageFocus:
       "Airbnb hosts, vacation rentals, lake homes, cabins, guest resets, and short-term rental turnovers",
@@ -639,9 +639,11 @@ export const services = [
       "Floor cleaning",
       "Linen reset if provided",
       "Final guest-area check",
+      "Hot tub care by arrangement",
     ],
 
     details: [
+      "For vacation rentals with hot tubs, ask about optional hot tub care as part of the turnover. We agree on the equipment, water-care needs, responsibilities and pricing with the host before service.",
       "Airbnb cleaning works best when expectations are clear before the first turnover, including what gets cleaned, what gets restocked, where supplies are kept, and what needs to be checked.",
       "This service is especially useful around Hot Springs, Lake Hamilton, Glenwood, Lake Greeson, cabins, lake homes, and short-term rentals that need a dependable cleaning process.",
       "Turnover pricing depends on the property size, guest use, timing, laundry needs, restock expectations, and how detailed the reset needs to be.",
