@@ -7,7 +7,7 @@ import { services } from "@/data/services";
 import type { Location } from "@/data/locations";
 import { reviews } from "@/data/reviews";
 import HotSpringsCleaningProof from "@/components/HotSpringsCleaningProof";
-import { FaArrowLeft, FaArrowRight, FaLocationDot } from "react-icons/fa6";
+import { FaArrowLeft, FaArrowRight, FaLocationDot, FaPhone } from "react-icons/fa6";
 
 type LocationPageProps = {
   location: Location;
@@ -154,14 +154,13 @@ export default function LocationLandingPage({ location }: LocationPageProps) {
                 <Link href="/#quote" className="btn-primary">
                   Request a Quote <FaArrowRight />
                 </Link>
-                {isHotSprings ? (
+                <a href="tel:8702604536" className="btn-secondary"><FaPhone /> Call (870) 260-4536</a>
                   <a
                     href="sms:8702604536"
                     className="font-bold text-[var(--gray-dark)] underline underline-offset-4"
                   >
-                    Text photos for a Hot Springs estimate
+                    Text photos for an estimate
                   </a>
-                ) : null}
               </div>
             </div>
           </div>
@@ -360,7 +359,7 @@ export default function LocationLandingPage({ location }: LocationPageProps) {
           </div>
         </section>
 
-        {isHotSprings ? (
+        {(
           <section className="section-padding bg-white">
             <div className="container-custom px-5">
               <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
@@ -374,14 +373,11 @@ export default function LocationLandingPage({ location }: LocationPageProps) {
                   </h2>
 
                   <p className="mt-5 text-lg leading-8 text-black/70">
-                    Hot Springs is a competitive cleaning market, so trust matters.
-                    Lyn & Lili’s Tidy House is building that trust through friendly
-                    service, detailed work, clear communication, and reviews from
-                    real customers.
+                    These are reviews from Lyn & Lili’s customers across our service area. We focus on friendly service, detailed work and clear communication.
                   </p>
 
                   <Link href="/#quote" className="btn-secondary mt-6">
-                    Ask About Hot Springs Cleaning <FaArrowRight />
+                    Ask About {location.city} Cleaning <FaArrowRight />
                   </Link>
                 </div>
 
@@ -405,7 +401,7 @@ export default function LocationLandingPage({ location }: LocationPageProps) {
               </div>
             </div>
           </section>
-        ) : null}
+        )}
 
         <section className="section-padding bg-white">
           <div className="container-custom max-w-4xl px-5">
