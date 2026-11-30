@@ -36,11 +36,11 @@ export default function Home() {
         <Hero />
         <TrustBar />
         <ServicesSection />
-        <ReviewsSection />
         <ServiceAreas />
-        <TobaccoWallCleaningFeature />
+        <ReviewsSection />
         <AddOnsSection />
         <SeniorPricingSection />
+        <TobaccoWallCleaningFeature />
         <BeforeAfterSection />
         <GallerySection />
         <AboutPreview />
