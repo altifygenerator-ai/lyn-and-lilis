@@ -7,7 +7,7 @@ import { FaPhone, FaArrowRight, FaWandMagicSparkles } from "react-icons/fa6";
 
 export default function Hero() {
   return (
-    <section className="relative flex min-h-screen items-center overflow-hidden pt-24">
+    <section className="relative flex min-h-[78svh] items-center overflow-hidden pb-12 pt-28 md:min-h-[85svh]">
       <Image
         src="/images/hero.png"
         alt=""
@@ -20,7 +20,7 @@ export default function Hero() {
 
       <div className="container-custom px-5">
         <motion.div
-          initial={{ opacity: 0, y: 26 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
           className="max-w-2xl"
@@ -30,16 +30,13 @@ export default function Hero() {
             Serving Hot Springs, Glenwood, Amity, Arkadelphia & nearby areas
           </p>
 
-          <h1 className="font-script text-6xl leading-none text-[var(--gray-dark)] md:text-8xl">
-            Lyn & Lili’s
+          <p className="font-script text-4xl text-[var(--pink)] md:text-5xl">Lyn & Lili’s Tidy House</p>
+          <h1 className="mt-3 font-heading text-4xl font-bold leading-tight text-[var(--gray-dark)] md:text-6xl">
+            Local House Cleaning in Hot Springs & Southwest Arkansas
           </h1>
 
-          <p className="mt-3 text-xl font-extrabold text-[var(--gray-dark)] md:text-2xl">
-            Tidy House Home Services
-          </p>
-
           <p className="mt-6 max-w-xl text-lg leading-8 text-black/70">
-            House cleaning, home organization, senior household help, Airbnb turnovers, and specialty cleaning across Hot Springs, Glenwood, Amity, Arkadelphia, and nearby Arkansas areas.
+            Need a regular house cleaner, a one-time deep clean or help getting a rental ready? Our local team serves Hot Springs, Glenwood, Amity, Arkadelphia, Malvern and nearby communities. We bring our own cleaning supplies.
           </p>
 
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
@@ -47,18 +44,23 @@ export default function Hero() {
               Request a Quote <FaArrowRight />
             </a>
             <a href="tel:8702604536" className="btn-secondary">
-              <FaPhone /> Call or Text
+              <FaPhone /> Call (870) 260-4536
             </a>
+            <a href="sms:8702604536" className="btn-secondary">Text Us</a>
           </div>
 
           <p className="mt-5 text-sm font-semibold text-[var(--gray-dark)]">
-            Looking for a house cleaner in Hot Springs?{" "}
+            Find cleaning services near you:{" "}
             <Link
               href="/house-cleaning-hot-springs-ar"
               className="underline decoration-[var(--pink)] underline-offset-4 hover:text-[var(--pink)]"
             >
-              See our Hot Springs cleaning services
-            </Link>
+              Hot Springs
+            </Link>{" · "}
+            <Link href="/house-cleaning-glenwood-ar" className="underline underline-offset-4">Glenwood</Link>{" · "}
+            <Link href="/house-cleaning-arkadelphia-ar" className="underline underline-offset-4">Arkadelphia</Link>{" · "}
+            <Link href="/house-cleaning-amity-ar" className="underline underline-offset-4">Amity</Link>{" · "}
+            <Link href="/house-cleaning-malvern-ar" className="underline underline-offset-4">Malvern</Link>
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3 text-sm font-semibold text-black/60">
