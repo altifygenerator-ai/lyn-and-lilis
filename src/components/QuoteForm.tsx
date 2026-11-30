@@ -147,11 +147,14 @@ export default function QuoteForm() {
 
           <div className="mt-8 space-y-4 text-white/75">
             <p className="flex items-center gap-3">
-              <FaPhone className="text-[var(--pink)]" /> Lili (870) 260-4536
-              <FaPhone className="text-[var(--pink)]" /> Lyn (870) 997-7893
+              <FaPhone className="text-[var(--pink)]" /> <a href="tel:8702604536" className="underline underline-offset-4">Lili (870) 260-4536</a>
             </p>
             <p className="flex items-center gap-3">
-              <FaEnvelope className="text-[var(--pink)]" /> lynandlilistidyhouse@gmail.com
+              <FaPhone className="text-[var(--pink)]" /> <a href="tel:8709977893" className="underline underline-offset-4">Lyn (870) 997-7893</a>
+              <a href="sms:8702604536" className="underline underline-offset-4">Text us</a>
+            </p>
+            <p className="flex items-center gap-3">
+              <FaEnvelope className="text-[var(--pink)]" /> <a href="mailto:lynandlilistidyhouse@gmail.com" className="break-all underline underline-offset-4">lynandlilistidyhouse@gmail.com</a>
             </p>
             <p className="flex items-center gap-3">
               <FaClock className="text-[var(--pink)]" /> Mon–Fri 9am–6pm • Sat/Sun by request
@@ -161,8 +164,8 @@ export default function QuoteForm() {
 
         <form onSubmit={handleSubmit} className="rounded-[2rem] bg-white p-6 text-[var(--gray-dark)]">
           <div className="grid gap-4 sm:grid-cols-2">
-            <input name="name" required placeholder="Name" className="input-style" />
-            <input name="phone" required placeholder="Phone" className="input-style" />
+            <input name="name" autoComplete="name" required placeholder="Name" className="input-style" />
+            <input name="phone" type="tel" autoComplete="tel" required placeholder="Phone" className="input-style" />
             <input name="email" type="email" placeholder="Email" className="input-style sm:col-span-2" />
 
             <select name="service" required value={selectedService} onChange={e=>setSelectedService(e.target.value)} className="input-style sm:col-span-2">
