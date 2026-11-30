@@ -17,7 +17,7 @@ export default function Footer() {
             </p>
 
             <p className="mt-4 max-w-sm text-sm leading-6 text-black/55">
-              Serving Amity, Glenwood, Arkadelphia, Hot Springs and surrounding
+              Serving Amity, Glenwood, Arkadelphia, Hot Springs, Malvern and surrounding
               Arkansas areas.
             </p>
           </div>
@@ -29,11 +29,11 @@ export default function Footer() {
               <p className="font-bold text-[var(--gray-dark)]">Contact</p>
 
               <p className="flex items-center gap-2">
-                <FaPhone /> (870) 260-4536
+                <FaPhone /> <a href="tel:8702604536" className="hover:underline">(870) 260-4536</a>
               </p>
 
               <p className="flex items-center gap-2 break-all">
-                <FaEnvelope /> lynandlilistidyhouse@gmail.com
+                <FaEnvelope /> <a href="mailto:lynandlilistidyhouse@gmail.com" className="hover:underline">lynandlilistidyhouse@gmail.com</a>
               </p>
             </div>
 
@@ -164,6 +164,7 @@ export default function Footer() {
                 >
                   Hot Springs Cleaning
                 </Link>
+                <Link href="/house-cleaning-malvern-ar" className="block hover:text-[var(--pink)]">Malvern Cleaning</Link>
               </div>
 
               <div className="pt-3">
